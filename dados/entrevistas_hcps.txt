@@ -1,0 +1,226 @@
+INFORMAÇÕES OPERACIONAIS DA HCPS — CONTEXTO DAS ENTREVISTAS
+
+Este documento reúne informações de contexto sobre a HCPS, obtidas em entrevistas
+com os sócios (Henrique e Cynthia) e os funcionários (Paulo, Luís, Manoel e Munique).
+Complementa a descrição dos processos padrão com detalhes operacionais (pessoas,
+produtos, números, cronograma).
+
+
+================================================================================
+VISÃO GERAL DA EMPRESA
+================================================================================
+
+A HCPS é uma distribuidora de peças e acessórios automotivos (entre os produtos
+estão engates, rádios, lona marítima e filmes automotivos). Atende pessoas físicas
+e jurídicas, sendo que cerca de 90% dos clientes são outras empresas.
+
+A empresa possui entre 150 e 200 clientes, em sua maioria recorrentes. Metade das
+vendas se concentra no Sul de Minas e a outra metade na região de Bragança Paulista
+(incluindo a pronta-entrega na própria loja).
+
+O faturamento é de aproximadamente R$ 360 mil por mês.
+
+A loja funciona das 08h00 às 18h00. O atendimento por WhatsApp ocorre quase 24
+horas por dia, com vendas frequentes fora do horário comercial.
+
+A empresa usa o sistema Futura Mobile (FuturaMobile) para registrar os pedidos, o
+controle de estoque e as entradas de mercadoria, e possui inventário e código de barras.
+
+Objetivos declarados pelos sócios: dobrar o faturamento mensal em até um ano e
+dobrar o tamanho da equipe, chegando a cerca de 10 funcionários.
+
+
+================================================================================
+PESSOAS E SUAS FUNÇÕES
+================================================================================
+
+Henrique (sócio): realiza as vendas pelo WhatsApp, lança os pedidos no Futura Mobile,
+faz os pedidos de compra aos fornecedores, prepara os pagamentos, define preços, faz a
+divulgação em grupos e coordena a equipe, incluindo a definição da ordem de entrega.
+
+Cynthia (sócia): responsável pelo financeiro. Emite as notas fiscais, prepara a
+documentação dos pedidos da viagem, executa os pagamentos e elabora o relatório
+mensal de pedidos dos clientes.
+
+Luís (funcionário): tem facilidade com informática e é o que mais conhece os processos
+da empresa. Cuida do estoque, lança as entradas de mercadoria no sistema, faz
+conferências e auxilia Henrique nos pedidos. Também atua como motorista (no sábado e
+quando necessário). Trabalha de segunda a sexta das 08h às 18h, com a quarta
+normalmente terminando mais tarde, e faz hora extra no sábado das 08h às 13h. Está há
+cerca de 3 anos na empresa.
+
+Paulo (funcionário): motorista responsável pela rota de Minas (com a caminhonete
+S10). Ajuda no estoque às segundas, terças e quartas. Busca a lona marítima em
+Campinas toda quarta-feira. Está há cerca de 3 anos na empresa.
+
+Manoel (funcionário): entregador das rotas da região. Também descarrega entregas,
+ajuda no básico do estoque, etiqueta e separa produtos, é o encarregado da
+manutenção dos veículos e busca filmes automotivos em Santana de Parnaíba quando
+necessário. Está há cerca de 7 meses na empresa.
+
+Munique: atua como assessoria doméstica/governanta na casa da Cynthia. Está
+envolvida no projeto de importação da empresa (ver seção específica).
+
+
+================================================================================
+DETALHES DO PROCESSO DE VENDAS
+================================================================================
+
+A venda se inicia quando o cliente procura o WhatsApp do Henrique para verificar a
+disponibilidade de um produto, perguntar o preço, tirar dúvidas e fazer o pedido. O
+pedido é então lançado no Futura Mobile.
+
+Definição de preço: Henrique acompanha o preço de mercado por meio de contato com
+4 a 5 distribuidoras e aplica uma margem percentual sobre cada produto (por exemplo,
+margem de 25% para a lona marítima). O preço é, em geral, flexível e sujeito a
+negociação.
+
+Pronta-entrega: quando o cliente liga, o produto está em estoque e ele já vem
+buscar, a separação é feita de forma rápida.
+
+Há um esquema de fechamento mensal para alguns clientes: o cliente compra ao longo
+do mês inteiro e, no fim do mês, Cynthia fecha o valor e passa para Henrique, que
+orienta os motoristas a cobrarem na próxima passagem pela loja do cliente.
+
+
+================================================================================
+ROTAS, ENTREGAS E CRONOGRAMA SEMANAL
+================================================================================
+
+A empresa tem três veículos: duas Ford Courier e uma S10. A S10 é usada na viagem
+de Minas (sob responsabilidade de Paulo) e as duas Courier nas entregas da região.
+Cada funcionário fica com um veículo durante o trabalho.
+
+Para a região de Bragança, há duas saídas de entrega por dia, por volta das 09h30
+e das 14h. Os clientes de Bragança normalmente vêm buscar os produtos na própria
+loja. Esse esquema funciona de segunda a sábado.
+
+ROTA DE MINAS (Paulo, com a S10):
+- Os pedidos de Minas são recebidos idealmente até quarta-feira por volta das 15h
+  (na prática, pedidos atrasados também são aceitos).
+- A partir das 16h começa o carregamento da caminhonete, que segue a ordem de saída
+  (FIFO) e termina por volta das 18h30 às 19h30.
+- Cynthia prepara as notas fiscais na ordem do carregamento.
+- Paulo sai de madrugada na quinta-feira (por volta das 03h) rumo a Minas.
+- A rota cobre cerca de 16 cidades, aproximadamente 1200 km.
+- Paulo fica em Minas e costuma chegar a Bragança na sexta-feira por volta das 22h.
+  Em caso de imprevisto na volta, chega no sábado à tarde.
+
+ROTAS DA REGIÃO (Manoel):
+- Segunda-feira: entregas em Atibaia, Bragança e, às vezes, Piracaia (circuito de
+  aproximadamente 1h50).
+- Terça e quinta-feira: entregas em Extrema, Camanducaia e Cambuí (cerca de 1h30 de
+  ida). Esse trajeto costuma pegar trânsito; em caso de acidentes na pista, há
+  atrasos de até 2 horas.
+- Sexta-feira: entregas em Águas de Lindóia, Monte Sião e Ouro Fino (aproximadamente
+  117 km e 2h16 de trajeto).
+- Quarta-feira: entregas em Bragança até as 16h; a partir das 17h, ajuda no
+  carregamento da S10 do Paulo.
+
+LINHA ATÉ OURO FINO: os pedidos são recebidos até quinta-feira no fim da tarde. Na
+sexta de manhã, carrega-se o veículo e Manoel sai para entregar por volta das 10h.
+
+BUSCAS SEMANAIS DE MERCADORIA: toda quarta-feira, Paulo busca lona marítima em
+Campinas (sai entre 9h e 10h e volta entre 13h30 e 14h). Os filmes automotivos são
+buscados em Santana de Parnaíba uma vez por semana; quando Paulo está buscando a
+lona, Manoel vai a Santana buscar os filmes, também na quarta.
+
+Os endereços de entrega são praticamente os mesmos ao longo da semana. Quando surge
+um endereço novo, Henrique procura o endereço e o motorista o insere no GPS.
+
+Nenhum fornecedor entrega na HCPS às quartas-feiras; os fornecedores são cientes
+disso.
+
+Não há regras ou metas definidas de tempo/urgência para as entregas; o prazo segue
+a necessidade do cliente, salvo urgência extrema ou pronta-entrega.
+
+CARREGAMENTO E SEPARAÇÃO: o carregamento ocorre no momento anterior à saída, pois
+aguarda-se acumular o máximo de entregas para decidir a ordem. Para separar os
+produtos, Henrique ou Luís indicam quais itens e a numeração (importante para
+engates e rádios, que têm vários modelos); Manoel etiqueta e separa em frente ao
+veículo, o que leva cerca de 15 minutos.
+
+
+================================================================================
+ESTOQUE
+================================================================================
+
+O responsável pelo estoque é Luís. As entradas de mercadoria são lançadas no Futura
+Mobile, que serve de base para o controle de estoque e para o alerta de reposição.
+
+Toda semana há pedido de reposição dos produtos que saíram. As caixas de produtos com
+garantia são separadas e guardadas para permitir o acionamento da garantia.
+
+O estoque atual está no limite de espaço. Há produtos de baixo giro (cerca de 1 ano
+parados), normalmente itens muito específicos, como os vários tipos de engate para
+cada modelo de carro.
+
+
+================================================================================
+NOTAS FISCAIS
+================================================================================
+
+Cynthia é a responsável pela emissão das notas fiscais.
+
+Para as entregas que exigem nota fiscal, Cynthia emite a nota e a entrega ao
+motorista (Paulo), que a leva para o cliente assinar e depois a devolve.
+
+
+================================================================================
+PAGAMENTOS E COBRANÇA
+================================================================================
+
+A forma de pagamento com concessionária é por boleto; com os demais clientes, é por
+cheque, dinheiro ou Pix.
+
+Cobrança mensal: todo dia 30, Cynthia elabora um relatório de tudo o que cada
+cliente pediu no mês e o envia a Henrique, que distribui aos funcionários para
+cobrarem (pessoalmente ou por Pix). A cobrança costuma chegar aos clientes entre os
+dias 3 e 5 do mês seguinte.
+
+No fim de cada mês, Henrique analisa o relatório de faturamento mensal para
+controlar despesas.
+
+
+================================================================================
+DIVULGAÇÃO E PROSPECÇÃO
+================================================================================
+
+A prospecção e a divulgação são feitas principalmente pelo Instagram (operado por
+uma conhecida da Cynthia) e por listas de transmissão no WhatsApp com os clientes já
+estabelecidos. Henrique usa fotos dos fornecedores ou tira fotos próprias dos
+produtos e dispara mensagens com frequência, buscando ser lembrado pelos clientes.
+
+
+================================================================================
+MANUTENÇÃO DE VEÍCULOS
+================================================================================
+
+Manoel é o encarregado da manutenção dos veículos. Ele abastece sempre no mesmo
+posto: Henrique entrega o dinheiro ou o cartão e Manoel retorna com a nota.
+
+Manoel verifica diariamente o nível de água e de óleo do carro sob sua
+responsabilidade, e também antes de viagens longas. Quando um carro está em revisão
+ou na oficina, Manoel assume o carro do Luís e as entregas dele.
+
+
+================================================================================
+TREINAMENTO DE NOVOS FUNCIONÁRIOS
+================================================================================
+
+O treinamento de novos colaboradores leva de 2 a 12 meses, dependendo do grau de
+responsabilidade e da competência técnica do cargo. O aprendizado ocorre
+principalmente na prática, com o acompanhamento dos funcionários mais antigos. Tanto
+Paulo quanto Luís levaram cerca de 3 a 4 meses para se adaptar.
+
+
+================================================================================
+PROJETO DE IMPORTAÇÃO (EM ESTÁGIO INICIAL)
+================================================================================
+
+A empresa estuda entrar no mercado de importação, com foco no Mercado Livre. Cynthia
+ficaria com a parte burocrática (impostos, taxas, financeiro) e Munique com a parte
+operacional e de gestão de estoque. O objetivo é reduzir custos, complementar o
+faturamento, ganhar competitividade e oferecer produtos novos na região, reduzindo a
+dependência das flutuações dos fornecedores. O projeto ainda não foi operacionalizado
+nem documentado, e nenhuma importação foi realizada até o momento.

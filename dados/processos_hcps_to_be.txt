@@ -1,0 +1,170 @@
+PROCESSOS DA HCPS — PROCESSO PADRÃO
+
+Este documento descreve, em texto, os processos padronizados da HCPS, uma empresa
+de vendas e distribuição de peças e acessórios automotivos que recebe pedidos
+(principalmente via WhatsApp) e realiza entregas por rotas na região de Bragança
+Paulista e no Sul de Minas. As descrições refletem o processo padrão a ser seguido.
+
+RESPONSÁVEIS ENVOLVIDOS NOS PROCESSOS:
+- Henrique: gestão (vendas pelo WhatsApp, lançamento de pedidos no sistema, pedidos
+  de compra, preparação de pagamentos, definição de preços e da ordem de entrega).
+- Cynthia: financeiro (emissão de notas fiscais, documentação dos pedidos e execução
+  dos pagamentos).
+- Luís: estoque e suporte (controle de estoque, lançamento de entradas, conferências;
+  também atua como motorista quando necessário).
+- Paulo: entregador (rota de Minas, com a caminhonete S10) e suporte no estoque.
+- Manoel: entregador (rotas da região), etiquetagem/separação e manutenção dos veículos.
+
+
+================================================================================
+PROCESSO 1 — FLUXO DE VENDAS
+================================================================================
+
+É o processo principal, do recebimento do pedido até a entrega e o fechamento da venda.
+
+1. Início: recebimento dos pedidos via WhatsApp (responsável: Henrique).
+2. Henrique lança o pedido no Futura Mobile, verificando se há mercadoria disponível.
+3. Decisão "Há produto disponível no estoque?":
+   - Se NÃO: caracteriza-se uma perda comercial (a venda é perdida). Fim deste pedido.
+   - Se SIM: segue para o passo 4.
+4. Decisão "O cliente faz parte do grupo 'Sul de Minas'?":
+   - Se SIM: segue para o caminho do grupo Sul de Minas (passo 5).
+   - Se NÃO: segue para o caminho da região / pronta-entrega (passo 15).
+
+   --- Caminho do grupo "Sul de Minas" ---
+
+5. Decisão "É quarta-feira, 15h00?":
+   - Se NÃO: aguarda-se; os pedidos continuam sendo acumulados até o horário de corte.
+   - Se SIM: Luís separa os pedidos da entrega para o grupo "Sul de Minas" com base na
+     ordem da viagem.
+6. Paulo e Manoel etiquetam os produtos.
+7. Carregamento da caminhonete (S10) até as 19h30, seguindo a ordem de saída.
+8. Cynthia prepara a documentação dos pedidos: imprime as notas fiscais dos pedidos e
+   um relatório para cada cliente, anexa os papéis e carimba, criando uma pasta para
+   cada cliente; em seguida ordena segundo a sequência da viagem, conferindo as notas
+   fiscais, e deixa as pastas ordenadas na loja para o Paulo pegar.
+9. Paulo parte para Minas às 03h00.
+10. Paulo realiza as entregas na ordem, recebendo as assinaturas e os pagamentos dos
+    clientes.
+11. Decisão "Houve atrasos ou acidentes na pista?":
+    - Se SIM: o motorista volta no sábado.
+    - Se NÃO: o motorista volta na sexta-feira.
+12. O motorista entrega o malote de dinheiro/cheque e as pastas com as notas fiscais
+    assinadas para o Henrique.
+13. Conferência do malote e das pastas no sábado de manhã.
+14. Fim da entrega do grupo "Sul de Minas".
+
+   --- Caminho da região / pronta-entrega (cliente fora do grupo Sul de Minas) ---
+
+15. Decisão "O cliente vem buscar o produto?":
+    - Se SIM: Luís separa o pedido para entregar ao cliente e a venda é finalizada
+      (Venda finalizada). Fim deste pedido.
+    - Se NÃO: segue para o passo 16.
+16. Decisão "São 09h30 ou 14h00?":
+    - Se SIM: aciona-se o subprocesso "Rota de Viagem" (ver Processo 4) para realizar a
+      entrega na região.
+    - Se NÃO: aguarda-se o próximo horário de saída (09h30 ou 14h00).
+
+
+================================================================================
+PROCESSO 2 — CONTROLE DE ESTOQUE
+================================================================================
+
+Trata do recebimento e do registro da mercadoria no estoque (responsável: Luís).
+
+1. Início: a mercadoria chega.
+2. Luís recebe a mercadoria e confere.
+3. Luís lança a mercadoria no sistema (Futura Mobile).
+4. Luís organiza a mercadoria no estoque.
+5. Fim.
+
+
+================================================================================
+PROCESSO 3 — PEDIDOS DE REPOSIÇÃO
+================================================================================
+
+Trata da reposição de estoque junto aos fornecedores.
+
+1. Início: alerta de falta no Futura Mobile (o sistema sinaliza que um produto atingiu
+   o nível de reposição).
+2. Avisa-se o Henrique.
+3. Henrique realiza os pedidos de reposição aos fornecedores (normalmente fora do
+   horário comercial).
+
+Observação: este processo se apoia no Controle de Estoque (Processo 2) como rotina
+contínua — é o lançamento correto das entradas e saídas no Futura que torna o alerta
+de falta confiável.
+
+
+================================================================================
+PROCESSO 4 — ROTA DE VIAGEM
+================================================================================
+
+Define qual rota o motorista seguirá nas entregas. É usado também como subprocesso
+dentro do Fluxo de Vendas.
+
+1. Início: definição da rota de viagem.
+2. Pergunta-se ao Henrique se é a rota usual. Decisão "É a rota usual?":
+   - Se SIM: utiliza-se a rota usual, definida pela tabela de rotas por dia da semana
+     (ver tabela abaixo).
+   - Se NÃO: o Henrique passa as novas instruções de entrega/busca (por exemplo, buscar
+     filme automotivo sob demanda).
+3. O motorista efetua as entregas conforme a rota definida.
+4. Ao final, o motorista entrega o malote de dinheiro/cheque e as pastas com as notas
+   fiscais assinadas para o Henrique.
+5. Fim.
+
+--- TABELA DE ROTAS USUAIS POR DIA DA SEMANA ---
+
+Segunda-feira: Manoel — Atibaia, Piracaia e Bragança; Paulo — Bragança e região;
+Luís — Bragança.
+Terça-feira: Manoel — Extrema, Camanducaia, Cambuí; Paulo — Bragança e região;
+Luís — Bragança.
+Quarta-feira: Manoel — Bragança; Paulo — Campinas, Minas; Luís — Bragança.
+Quinta-feira: Manoel — Extrema, Camanducaia, Cambuí; Paulo — Minas; Luís — Bragança.
+Sexta-feira: Manoel — Águas de Lindóia, Monte Sião, Ouro Fino; Paulo — Minas;
+Luís — Bragança.
+Sábado: Manoel — (sem rota definida); Paulo — chega de Minas, dependendo do atraso;
+Luís — Bragança.
+
+
+================================================================================
+PROCESSO 5 — MANUTENÇÃO DE VEÍCULOS
+================================================================================
+
+Trata da manutenção dos veículos (responsável: Manoel). Tem dois fluxos.
+
+--- Fluxo A: Abastecimento, Reparo ou Revisão ---
+
+1. Início: surge a necessidade de abastecer, reparar ou fazer revisão do veículo.
+2. O funcionário pede dinheiro ou cartão ao Henrique.
+3. Realiza-se a manutenção.
+4. O funcionário devolve o dinheiro ou o cartão ao Henrique, junto com a nota fiscal.
+5. Fim.
+
+--- Fluxo B: Checagem de níveis ---
+
+1. Início: o responsável verifica os níveis de água e de óleo do carro diariamente e
+   também antes de viagens longas.
+2. Decisão sobre os níveis:
+   - Se algum nível estiver fora do padrão: corrigir a irregularidade e seguir para a viagem.
+   - Se os níveis estiverem adequados: seguir direto para a viagem.
+
+
+================================================================================
+PROCESSO 6 — PAGAMENTOS
+================================================================================
+
+Trata da preparação e execução dos pagamentos da empresa (Henrique prepara, Cynthia
+executa).
+
+1. Início: boletos e notas a pagar chegam ao longo da semana.
+2. Henrique arquiva os boletos em uma pasta física, em ordem por dia.
+3. No início da semana, Henrique agenda os pagamentos para a semana inteira.
+4. Decisão "Há saldo no banco?":
+   - Se NÃO: separa-se o dinheiro no banco; em seguida segue para o passo 5.
+   - Se SIM: segue para o passo 5.
+5. Henrique passa os pagamentos agendados para a Cynthia.
+6. Cynthia executa os pagamentos.
+7. Henrique faz a conferência.
+8. Pagamentos concluídos.
